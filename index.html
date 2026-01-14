@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Family Tree - Ihsan Maulana</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Treant -->
+  <link rel="stylesheet" href="https://fperucic.github.io/treant-js/Treant.css">
+  <script src="https://fperucic.github.io/treant-js/vendor/raphael.js"></script>
+  <script src="https://fperucic.github.io/treant-js/Treant.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Family Tree</h1>
+  <p>Ihsan Maulana</p>
+</header>
+
+<main>
+  <section class="control-panel">
+    <h2>Kelola Anggota Keluarga</h2>
+
+    <label>Pilih Orang</label>
+    <select id="personSelect"></select>
+
+    <label>Jenis Relasi</label>
+    <select id="relationType">
+      <option value="parent">Add Parent</option>
+      <option value="sibling">Add Sibling</option>
+      <option value="partner">Add Partner</option>
+      <option value="child">Add Child</option>
+    </select>
+
+    <label>Nama Anggota Baru</label>
+    <input type="text" id="newName" placeholder="Masukkan nama">
+
+    <button onclick="addRelation()">Tambah</button>
+    <button class="danger" onclick="deletePerson()">Hapus Orang Terpilih</button>
+  </section>
+
+  <section class="tree-section">
+    <h2>Visualisasi Family Tree</h2>
+    <div id="tree-container"></div>
+  </section>
+</main>
+
+<footer>
+  UAS Matematika Informatika © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #111827;
+  overflow-x: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+h2 {
+    text-align: center;
+    width: 46%;
+}
+
+header p {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.control-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.control-panel h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.control-panel label {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.control-panel input,
+.control-panel select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.control-panel input:focus,
+.control-panel select:focus {
+  border-color: #2563eb;
+}
+
+.control-panel button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.control-panel button:hover {
+  background: #1d4ed8;
+}
+
+.control-panel .danger {
+  background: #dc2626;
+}
+
+.control-panel .danger:hover {
+  background: #b91c1c;
+}
+
+.tree-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+#tree-container {
+  width: 46%;
+  height: 80vh;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  margin-top: 10px;
+}
+
+/* Treant Node Style */
+.node {
+  background: white;
+  border: 2px solid #2563eb;
+  border-radius: 12px;
+  padding: 10px 14px;
+  min-width: 160px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.node-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.node-title {
+  font-size: 12px;
+  color: #374151;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  background: #e5e7eb;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
